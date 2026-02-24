@@ -1,0 +1,100 @@
+/* El fondo*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background-image: url("fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* El color del formulario */
+.contenedor {
+  background: rgba(255,255,255,0.96);
+  padding: 30px;
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+h1 {
+  margin: 0;
+  color: #1c3f6e;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 9px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #2d8be6;
+  box-shadow: 0 0 4px rgba(45,139,230,0.5);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.check input {
+  width: auto;
+  margin: 0;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #2d8be6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1f6fd1;
+}
+
+.error {
+  color: #d93025;
+  font-size: 13px;
+}
+
+.exito {
+  color: #1e8e3e;
+  background: #e6f4ea;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  text-align: center;
+}

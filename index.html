@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario web validado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>Contact form</h1>
+  <p class="subtitulo">
+    Rellena el formulario y nos pondremos en contacto contigo.
+  </p>
+
+  <form id="formulario" novalidate>
+
+    <!-- esto es para crear el label de el nombre -->
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" required minlength="3">
+    <span class="error" id="errorNombre"></span>
+
+    <!-- esto es para crear el label de el email -->
+    <label for="email">Email</label>
+    <input type="email" id="email" required>
+    <span class="error" id="errorEmail"></span>
+
+    <!-- esto es para crear el label de el telefono -->
+    <label for="telefono">Teléfono</label>
+    <input type="tel" id="telefono" pattern="[0-9]{9}" placeholder="9 dígitos" required>
+    <span class="error" id="errorTelefono"></span>
+
+    <!-- esto es para crear el label de el fecha -->
+    <label for="fecha">Fecha de contacto</label>
+    <input type="date" id="fecha" required>
+    <span class="error" id="errorFecha"></span>
+
+    <!-- esto es para crear el label de el checbox mensaje-->
+    <label for="tipo">Tipo de mensaje</label>
+    <select id="tipo" required>
+      <option value="">Selecciona una opción</option>
+      <option value="consulta">Consulta</option>
+      <option value="soporte">Soporte</option>
+      <option value="reserva">Reserva</option>
+    </select>
+    <span class="error" id="errorTipo"></span>
+
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" rows="4" maxlength="200" required></textarea>
+    <span class="error" id="errorMensaje"></span>
+
+    <label class="check">
+      <input type="checkbox" id="condiciones" required>
+      Acepto las condiciones
+    </label>
+    <span class="error" id="errorCondiciones"></span>
+
+    <div id="mensajeExito" class="exito" aria-live="polite"></div>
+
+    <button type="submit">ENVIAR FORMULARIO</button>
+
+  </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
